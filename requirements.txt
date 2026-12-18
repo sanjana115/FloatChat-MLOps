@@ -2,6 +2,9 @@ numpy==2.3.4
 pandas==2.3.3
 scikit-learn==1.10.0
 joblib
-fastapi==0.168.3
+xarray
+netCDF4
+matplotlib
+fastapi
 uvicorn
 pydantic==2.14.4
