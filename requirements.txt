@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+joblib
+xarray
+netCDF4
+matplotlib
+fastapi
+uvicorn
+pydantic

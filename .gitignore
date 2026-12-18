@@ -1,0 +1,6 @@
+*.nc
+data/
+__pycache__/
+.ipynb_checkpoints/
+.env
+outputs/argo_anomaly_results.csv
